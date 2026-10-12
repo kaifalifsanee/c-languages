@@ -7,4 +7,3 @@ int main(){
 
     printf("Your area is: %d",side*side );
     return 0;
-}

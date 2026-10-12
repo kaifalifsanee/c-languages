@@ -6,7 +6,7 @@ void _printNumbers(int arr[], int n);
 int main(){
     int arr[] = {1,2,3,4,5,6};
 
-    printNumbers(arr, 6);a
+    printNumbers(arr, 6);
     _printNumbers(arr, 6);
 
     return 0;
